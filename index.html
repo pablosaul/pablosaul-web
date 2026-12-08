@@ -115,7 +115,10 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 .pc p.d{font-size:18px;font-weight:600;color:#474B57}
 .pc .s{font-size:14px;color:#6F6A60;margin-top:auto;padding-top:8px}
 .bar{display:flex;height:28px;border-radius:var(--r-xs);overflow:hidden;margin-top:16px}
-.bar i{display:block}.bar .a{width:3%;background:#B81D23}.bar .b{width:7%;background:#E8888B}.bar .c{width:90%;background:var(--noche)}
+.bar i{display:block}.bar .a{width:3%;background:#B81D23}.bar .b{width:7%;background:#E8888B}.bar .c{width:90%;background:#1F7A4D}
+.bar i{transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.1,1)}
+.bar .b{transition-delay:.25s}.bar .c{transition-delay:.5s}
+.in .bar i{transform:none}
 .leg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:12px;font-size:14px;color:#474B57;font-weight:600;line-height:1.4}
 .leg b{display:block;font:400 28px var(--num);color:#B81D23;line-height:1.1}
 .leg .r{text-align:right}
@@ -131,9 +134,9 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 <p class="k rv">El punto de partida</p>
 <h2 class="rv">Casi todas las marcas le hablan solo al que ya va a <em>comprar</em></h2>
 <div class="prob">
-<div class="pc rv"><p class="n">90%</p><p class="d">aún no sabe que te necesita. Si tu contenido le hace verlo, te compra y se queda contigo.</p>
+<div class="pc rv"><p class="n" data-to="90" data-suf="%">90%</p><p class="d">aún no sabe que te necesita. Si tu contenido le hace verlo, te compra y se queda contigo.</p>
 <div class="bar" role="img" aria-label="3% compra ahora, 7% está abierto a comprar, 90% aún no sabe que te necesita"><i class="a"></i><i class="b"></i><i class="c"></i></div>
-<div class="leg"><p><b>10%</b>está cerca de comprar<span>3% compra hoy<br>7% lo está evaluando</span></p><p class="r"><b>90%</b>todavía no lo sabe<span>tu mayor oportunidad</span></p></div>
+<div class="leg"><p><b data-to="10" data-suf="%">10%</b>está cerca de comprar<span>3% compra hoy<br>7% lo está evaluando</span></p><p class="r"><b data-to="90" data-suf="%">90%</b>todavía no lo sabe<span>tu mayor oportunidad</span></p></div>
 <p class="s" style="margin-top:12px;padding-top:0">Fuente: Chet Holmes, «The Ultimate Sales Machine» (pirámide del comprador).</p>
 <p class="ag">Casi todas las agencias solo hacen contenido para ese <b>10%</b>. Por eso no generan resultados orgánicos.</p></div>
 <div class="pc rv"><p class="n">42.7%</p><p class="d">de lo que publican las marcas habla de su producto. Solo el <b style="color:#B81D23">4.7%</b> enseña algo útil a su cliente.</p>
