@@ -60,15 +60,19 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 #inicio .ghost{position:absolute;right:-6vw;top:-4vw;font:clamp(220px,34vw,560px)/1 var(--num);color:transparent;-webkit-text-stroke:2px rgba(224,40,46,.28);pointer-events:none;animation:drift 10s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translate(-40px,20px)}}
 .pill{display:inline-block;white-space:nowrap;max-width:100%;font:700 14px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px calc(16px - .12em) 8px 16px;margin-bottom:32px}
-.facts{display:flex;flex-wrap:wrap;gap:32px;margin-top:32px;font-weight:700;color:#474B57}
-.facts span{display:flex;align-items:baseline;gap:8px}
-.facts .n{font-size:40px;color:#B81D23}
 .hero-ph{position:relative;align-self:center}
 .hero-ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r-l);box-shadow:0 30px 60px rgba(14,18,32,.25)}
 .hero-ph::after{content:"Estratega de contenido · Lima";position:absolute;left:16px;bottom:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px calc(12px - .12em) 8px 12px}
 @media(max-width:380px){.stage p{font-size:10px!important;letter-spacing:0!important;padding:8px 12px!important}}
 @media(max-width:480px){.stage p{letter-spacing:.02em;font-size:11px;white-space:nowrap;padding:8px calc(12px - .02em) 8px 12px}.pill{letter-spacing:.04em;font-size:12px;padding:8px calc(12px - .04em) 8px 12px}}
 @media(max-width:860px){#inicio .wrap{grid-template-columns:1fr;gap:40px}.hero-ph{max-width:520px;width:100%;margin:0 auto}}
+#cifras{padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px)}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.big3>div{padding:8px clamp(16px,2.5vw,40px);border-left:1px solid var(--linea)}
+.big3>div:first-child{border-left:0;padding-left:0}
+.big3 .n{font-size:clamp(48px,5.2vw,80px);white-space:nowrap;letter-spacing:-.01em}
+.big3 p:not(.n){font-size:clamp(16px,1.5vw,20px);font-weight:700;color:#D9D3C6;margin-top:12px;max-width:24ch}
+@media(max-width:860px){.big3{grid-template-columns:1fr}.big3>div{border-left:0;border-top:1px solid var(--linea);padding:32px 0}.big3>div:first-child{border-top:0;padding-top:0}.big3 .n{font-size:clamp(56px,17vw,96px)}}
 </style>
 <section class="band h" id="inicio"><div class="grid"></div><div class="wrap">
 <p class="ghost" aria-hidden="true">2027</p>
@@ -76,10 +80,16 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 <p class="pill">Estrategia · Contenido · IA · Lima</p>
 <h1>Ideas que conectan con <em>personas</em></h1>
 <p class="lead">Estrategia y gestión de contenido en redes sociales. Partimos de lo que pasa hoy en la calle, lo cruzamos con lo que tu marca quiere decir y lo medimos todo.</p>
-<p class="facts"><span><b class="n">+400</b> marcas trabajadas</span><span><b class="n">14</b> años de experiencia</span></p>
 </div>
 <div class="hero-ph rv"><img src="assets/pablo-retrato.jpg" alt="Pablo Saul, estratega de contenido"></div>
 </div></section>
+<section class="band" id="cifras"><div class="wrap">
+<p class="k rv">En números</p>
+<div class="big3 rv">
+<div><p class="n" data-to="400" data-pre="+">+400</p><p>marcas trabajadas en nuestra trayectoria</p></div>
+<div><p class="n" data-to="14577043">14,577,043</p><p>visualizaciones del contenido en 2026</p></div>
+<div><p class="n" data-to="831570">831,570</p><p>seguidores en las cuentas que gestionamos hoy</p></div>
+</div></div></section>
 
 
 <style>
@@ -87,15 +97,15 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 .quien .role{font-size:22px;font-weight:700;margin-top:8px}
 .mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .mini div{background:var(--noche2);padding:24px;border-radius:var(--r-s)}
-.mini .n{font-size:clamp(28px,2.8vw,40px);white-space:nowrap}
+.mini .n{font-size:clamp(24px,2.2vw,34px);white-space:nowrap}
 .mini p:not(.n){font-size:16px;font-weight:700;color:#B8B3A8;margin-top:8px}
 @media(max-width:860px){.quien{grid-template-columns:1fr;gap:32px}}
-@media(max-width:600px){.mini{grid-template-columns:1fr;gap:8px}.mini div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 24px}.mini p:not(.n){margin-top:0;text-align:right}.mini .n{font-size:36px}}
+.mini{grid-template-columns:1fr;gap:8px}.mini div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 24px}.mini p:not(.n){margin-top:0;text-align:right}.mini .n{font-size:clamp(32px,3vw,40px)}
 </style>
 <section class="band" id="quien"><div class="wrap quien">
 <div class="rv"><p class="k">Quién está detrás</p><h2>Pablo Saul Alvarado</h2><p class="role">Content marketing strategist · fundador de la agencia Don Juan</p>
 <p class="lead">Comunicador especializado en la gestión de estrategias de contenido, con estudios en gestión de contenidos en Colombia, Brasil y Perú. Creador de programas de emprendimiento y capacitación para Latinoamérica y facilitador en la Cámara de Comercio de Lima, en el programa de Ventas Digitales.</p></div>
-<div class="mini rv"><div><p class="n" data-to="15500">15,500</p><p>Instagram</p></div><div><p class="n" data-to="35000">35,000</p><p>TikTok</p></div><div><p class="n" data-to="2881">2,881</p><p>piezas en 2026</p></div></div>
+<div class="mini rv"><div><p class="n" data-to="15500">15,500</p><p>Instagram</p></div><div><p class="n" data-to="35000">35,000</p><p>TikTok</p></div><div><p class="n" data-to="14" data-suf=" años">14 años</p><p>de experiencia</p></div></div>
 </div></section>
 
 <style>
@@ -286,8 +296,8 @@ td small{display:block;color:var(--piedra);font-size:14px}
 <h2 class="rv" style="margin-top:8px">visualizaciones del contenido de las marcas que <em>gestionamos</em></h2>
 <div class="kp rv">
 <div><p class="n" data-to="670980">670,980</p><p>interacciones</p></div>
-<div><p class="n" data-to="13">13</p><p>marcas activas hoy</p></div>
-<div><p class="n" data-to="831570">831,570</p><p>seguidores en las cuentas que gestionamos</p></div>
+<div><p class="n" data-to="2881">2,881</p><p>piezas publicadas</p></div>
+<div><p class="n" data-to="102362" data-pre="+">+102,362</p><p>visitas a perfiles y páginas</p></div>
 <div><p class="n" data-to="44952" data-pre="+">+44,952</p><p>seguidores nuevos</p></div>
 </div>
 <div class="split">
@@ -309,7 +319,7 @@ td small{display:block;color:var(--piedra);font-size:14px}
 </div>
 </div>
 </div>
-<p class="src rv">Fuente: Metricool, 13 marcas activas, del 1 de enero al 7 de diciembre de 2026 (o desde el inicio del servicio de cada marca). Visualizaciones = impresiones o vistas por publicación, sin historias.</p>
+<p class="src rv">Fuente: Metricool, 13 marcas activas, del 1 de enero al 7 de diciembre de 2026 (o desde el inicio del servicio de cada marca). Visualizaciones = impresiones o vistas por publicación, sin historias. Las visitas no incluyen Instagram, que ya no entrega ese dato.</p>
 </div></section>
 
 <style>
