@@ -114,17 +114,21 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 .pc .n{font-size:clamp(56px,6vw,88px);color:#B81D23}
 .pc p.d{font-size:18px;font-weight:600;color:#474B57}
 .pc .s{font-size:14px;color:#6F6A60;margin-top:auto;padding-top:8px}
-.pyr{display:flex;flex-direction:column;gap:8px;margin-top:8px}
-.pyr div{display:grid;grid-template-columns:56px 1fr;align-items:baseline;gap:8px;font-size:16px;font-weight:700}
-.pyr b{font-family:var(--num);font-weight:400;font-size:28px;color:#B81D23}
+.bar{display:flex;height:28px;border-radius:var(--r-xs);overflow:hidden;margin-top:16px}
+.bar i{display:block}.bar .a{width:3%;background:#B81D23}.bar .b{width:7%;background:#E8888B}.bar .c{width:90%;background:var(--noche)}
+.leg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:12px;font-size:14px;color:#474B57;font-weight:600;line-height:1.4}
+.leg b{display:block;font:400 28px var(--num);color:#B81D23;line-height:1.1}
+.leg .r{text-align:right}
+.leg span{display:block;font-size:12px;font-weight:600;color:#6F6A60;margin-top:4px}
 @media(max-width:860px){.prob{grid-template-columns:1fr}}
 </style>
 <section class="band h" id="problema"><div class="wrap">
 <p class="k rv">El punto de partida</p>
 <h2 class="rv">Casi todas las marcas le hablan solo al que ya va a <em>comprar</em></h2>
 <div class="prob">
-<div class="pc rv"><p class="n">10%</p><p class="d">de la gente está cerca de comprar. El contenido de venta solo le habla a ellos.</p>
-<div class="pyr"><div><b>3%</b>está comprando ahora</div><div><b>7%</b>está abierto a comprar</div><div><b>90%</b>no lo piensa, cree o sabe que no le interesa… por ahora</div></div>
+<div class="pc rv"><p class="n">90%</p><p class="d">aún no sabe que te necesita. Si tu contenido le hace verlo, te compra y se queda contigo.</p>
+<div class="bar" role="img" aria-label="3% compra ahora, 7% está abierto a comprar, 90% aún no sabe que te necesita"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+<div class="leg"><p><b>10%</b>está cerca de comprar<span>3% compra hoy<br>7% lo está evaluando</span></p><p class="r"><b>90%</b>todavía no lo sabe<span>tu mayor oportunidad</span></p></div>
 <p class="s">Fuente: Chet Holmes, «The Ultimate Sales Machine» (pirámide del comprador).</p></div>
 <div class="pc rv"><p class="n">42.7%</p><p class="d">de lo que publican las marcas habla de su producto. Solo el <b style="color:#B81D23">4.7%</b> enseña algo útil a su cliente.</p>
 <p class="s">Fuente: Metricool, estudio de redes sociales y ecommerce 2026 (marcas de ecommerce).</p></div>
