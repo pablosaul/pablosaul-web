@@ -59,14 +59,15 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 #inicio h1{font-size:clamp(48px,8.2vw,112px);line-height:.98}
 #inicio .ghost{position:absolute;right:-6vw;top:-4vw;font:clamp(220px,34vw,560px)/1 var(--num);color:transparent;-webkit-text-stroke:2px rgba(224,40,46,.28);pointer-events:none;animation:drift 10s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translate(-40px,20px)}}
-.pill{display:inline-block;white-space:nowrap;max-width:100%;font:700 14px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px 16px;margin-bottom:32px}
+.pill{display:inline-block;white-space:nowrap;max-width:100%;font:700 14px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px calc(16px - .12em) 8px 16px;margin-bottom:32px}
 .facts{display:flex;flex-wrap:wrap;gap:32px;margin-top:32px;font-weight:700;color:#474B57}
 .facts span{display:flex;align-items:baseline;gap:8px}
 .facts .n{font-size:40px;color:#B81D23}
 .hero-ph{position:relative;align-self:center}
 .hero-ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r-l);box-shadow:0 30px 60px rgba(14,18,32,.25)}
-.hero-ph::after{content:"Estratega de contenido · Lima";position:absolute;left:16px;bottom:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px 12px}
-@media(max-width:480px){.pill{letter-spacing:.04em;font-size:12px;padding:8px 12px}}
+.hero-ph::after{content:"Estratega de contenido · Lima";position:absolute;left:16px;bottom:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px calc(12px - .12em) 8px 12px}
+@media(max-width:380px){.stage p{font-size:10px!important;letter-spacing:0!important;padding:8px 12px!important}}
+@media(max-width:480px){.stage p{letter-spacing:.02em;font-size:11px;white-space:nowrap;padding:8px calc(12px - .02em) 8px 12px}.pill{letter-spacing:.04em;font-size:12px;padding:8px calc(12px - .04em) 8px 12px}}
 @media(max-width:860px){#inicio .wrap{grid-template-columns:1fr;gap:40px}.hero-ph{max-width:520px;width:100%;margin:0 auto}}
 </style>
 <section class="band h" id="inicio"><div class="grid"></div><div class="wrap">
@@ -360,7 +361,7 @@ td small{display:block;color:var(--piedra);font-size:14px}
 .cursos{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start;margin-top:48px}
 .stage{position:relative}
 .stage img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 42%;border-radius:var(--r-l)}
-.stage p{position:absolute;left:16px;bottom:16px;right:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px 12px;width:max-content;max-width:calc(100% - 32px)}
+.stage p{position:absolute;left:16px;bottom:16px;right:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px calc(12px - .12em) 8px 12px;width:max-content;max-width:calc(100% - 32px)}
 .formats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:32px}
 .formats div{background:var(--hueso2);padding:16px 24px;border-radius:var(--r-s)}
 .formats h3{font-size:22px}.formats p{font-size:14px;color:#474B57;margin-top:8px}
@@ -380,7 +381,7 @@ td small{display:block;color:var(--piedra);font-size:14px}
 <h2 class="rv">Cursos, charlas y <em>conferencias</em></h2>
 <p class="lead rv">Además de la agencia, formo equipos y emprendedores en marketing digital, ventas por redes sociales, creación de contenido e inteligencia artificial. Desde 2023 soy docente del Centro de Capacitación de la Cámara de Comercio de Lima.</p>
 <div class="cursos">
-<div class="stage rv"><img src="assets/pablo-escenario.jpg" alt="Pablo Saul dando una conferencia en un escenario" loading="lazy"><p>«Tu historia es el único producto que nadie puede copiar»</p></div>
+<div class="stage rv"><img src="assets/pablo-escenario.jpg" alt="Pablo Saul dando una conferencia en un escenario" loading="lazy"><p>«Tu historia es el único producto<br>que nadie puede copiar»</p></div>
 <div class="rv">
 <div class="formats"><div><h3>Cursos y diplomados</h3><p>Programas de varias sesiones, virtuales o presenciales.</p></div><div><h3>Charlas y talleres</h3><p>Sesiones de 2 a 4 horas para equipos y emprendedores.</p></div><div><h3>Conferencias</h3><p>Ponencias para congresos y eventos corporativos.</p></div></div>
 <p class="cgrp">diplomados y programas de especialización · CCL</p>
