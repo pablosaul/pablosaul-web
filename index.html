@@ -149,6 +149,12 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 <style>
 .venn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:40px}
 .venn svg{width:100%;height:auto}
+.vc1,.vc2,.vl{fill:#1A2033;transition:fill .8s ease}.vl{fill:transparent;transform-origin:280px 180px;transform:scale(.6);opacity:0;transition:fill .6s ease 2.2s,transform .7s cubic-bezier(.3,1.5,.5,1) 2.2s,opacity .4s ease 2.2s}
+.vt1,.vt2,.vt3{fill:#EDE6D8;transition:fill .6s ease}.vt3{opacity:0;transition:opacity .4s ease 2.5s}
+.venn svg.in .vc1{fill:#EDE6D8;transition-delay:.3s}.venn svg.in .vt1{fill:#0E1220;transition-delay:.5s}
+.venn svg.in .vc2{fill:#9A968C;transition-delay:1.2s}.venn svg.in .vt2{fill:#0E1220;transition-delay:1.4s}
+.venn svg.in .vl{fill:#E0282E;transform:none;opacity:1}.venn svg.in .vt3{fill:#0E1220;opacity:1}
+
 .tools{display:grid;gap:16px}
 .tool{display:flex;gap:16px;align-items:flex-start;background:var(--noche2);padding:24px 24px;border-radius:var(--r-s)}
 .dot{width:52px;height:52px;border-radius:26px;background:var(--hueso);color:var(--noche);display:flex;align-items:center;justify-content:center;flex:none}
@@ -167,11 +173,11 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 <h2 class="rv">Partimos de lo que pasa hoy en la calle, no solo de lo que la marca quiere <em>decir</em></h2>
 <div class="venn">
 <svg class="rv" viewBox="0 0 560 360" role="img" aria-label="Dos círculos que se cruzan: lo que pasa hoy en la calle y lo que la marca quiere decir; en el cruce, nuestro contenido">
-<circle cx="200" cy="180" r="150" fill="#1A2033" stroke="#EDE6D8" stroke-width="3"/><circle cx="360" cy="180" r="150" fill="#1A2033" stroke="#EDE6D8" stroke-width="3" fill-opacity=".6"/>
-<path d="M280 53 A150 150 0 0 1 280 307 A150 150 0 0 1 280 53Z" fill="#E0282E"/>
-<text x="132" y="176" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">Lo que pasa</text><text x="132" y="201" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">en la calle</text>
-<text x="432" y="164" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">Lo que</text><text x="432" y="189" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">la marca</text><text x="432" y="214" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">quiere decir</text>
-<text x="280" y="176" fill="#0E1220" font-family="Inter Tight,Arial" font-weight="900" font-size="17" text-anchor="middle">Nuestro</text><text x="280" y="198" fill="#0E1220" font-family="Inter Tight,Arial" font-weight="900" font-size="17" text-anchor="middle">contenido</text>
+<circle class="vc1" cx="200" cy="180" r="150" stroke="#EDE6D8" stroke-width="3"/><circle class="vc2" cx="360" cy="180" r="150" stroke="#EDE6D8" stroke-width="3"/>
+<path class="vl" d="M280 53 A150 150 0 0 1 280 307 A150 150 0 0 1 280 53Z"/>
+<text class="vt1" x="132" y="176"  font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">Lo que pasa</text><text class="vt1" x="132" y="201"  font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">en la calle</text>
+<text class="vt2" x="432" y="164"  font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">Lo que</text><text class="vt2" x="432" y="189"  font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">la marca</text><text class="vt2" x="432" y="214"  font-family="Inter Tight,Arial" font-weight="700" font-size="19" text-anchor="middle">quiere decir</text>
+<text class="vt3" x="280" y="176" font-family="Inter Tight,Arial" font-weight="900" font-size="17" text-anchor="middle">Nuestro</text><text class="vt3" x="280" y="198" font-family="Inter Tight,Arial" font-weight="900" font-size="17" text-anchor="middle">contenido</text>
 </svg>
 <div class="tools rv">
 <div class="tool"><div class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><div><h3>Tendencias</h3><p>Leemos la conversación real antes de proponer un tema.</p></div></div>
