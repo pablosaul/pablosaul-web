@@ -345,22 +345,13 @@ td small{display:block;color:var(--piedra);font-size:14px}
 
 
 <style>
-.cursos{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start;margin-top:48px}
+.cursos{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center;margin-top:48px}
 .stage{position:relative}
 .stage img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 42%;border-radius:var(--r-l)}
 .stage p{position:absolute;left:16px;bottom:16px;right:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px calc(12px - .12em) 8px 12px;width:max-content;max-width:calc(100% - 32px)}
-.formats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:32px}
-.formats div{background:var(--hueso2);padding:16px 24px;border-radius:var(--r-s)}
-.formats h3{font-size:22px}.formats p{font-size:14px;color:#474B57;margin-top:8px}
-.clist{display:grid;gap:0;border-top:2px solid var(--noche)}
-.clist>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:16px 0;border-bottom:1px solid #CDC3AF;align-items:baseline}
-.clist b{font-size:16px;line-height:1.35}.clist small{display:block;font-size:14px;color:#6F6A60;font-weight:600;margin-top:4px}
-.clist span{font:400 22px var(--num);color:#B81D23;white-space:nowrap}
-.cgrp{font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;color:#6F6A60;margin:24px 0 8px}
-.cgrp:first-of-type{margin-top:0}
-.clist .x{display:none}.cursos.all .clist .x{display:grid}
-.btnd{font:800 16px var(--disp);color:var(--noche);background:transparent;border:1.5px solid #6F6A60;border-radius:999px;padding:12px 24px;min-height:48px;margin-top:24px;cursor:pointer}
-.btnd:hover{border-color:var(--noche)}.btnd:focus-visible{outline:3px solid var(--noche);outline-offset:3px}
+.formats{display:grid;grid-template-columns:1fr;gap:16px}
+.formats div{background:var(--hueso2);padding:32px;border-radius:var(--r-m)}
+.formats h3{font-size:28px}.formats p{font-size:16px;color:#474B57;margin-top:8px}
 @media(max-width:860px){.cursos{grid-template-columns:1fr}.stage{max-width:520px}.formats{grid-template-columns:1fr}}
 </style>
 <section class="band h" id="cursos"><div class="wrap">
@@ -371,28 +362,6 @@ td small{display:block;color:var(--piedra);font-size:14px}
 <div class="stage rv"><img src="assets/pablo-escenario.jpg" alt="Pablo Saul dando una conferencia en un escenario" loading="lazy"><p>«Tu historia es el único producto<br>que nadie puede copiar»</p></div>
 <div class="rv">
 <div class="formats"><div><h3>Cursos y diplomados</h3><p>Programas de varias sesiones, virtuales o presenciales.</p></div><div><h3>Charlas y talleres</h3><p>Sesiones de 2 a 4 horas para equipos y emprendedores.</p></div><div><h3>Conferencias</h3><p>Ponencias para congresos y eventos corporativos.</p></div></div>
-<p class="cgrp">diplomados y programas de especialización · CCL</p>
-<div class="clist">
-<div><b>Diplomado en Gerencia de Ventas<small>Herramientas digitales, ventas digitales y LinkedIn</small></b><span>2025–2026</span></div>
-<div class="x"><b>Diplomado en Gerencia Comercial</b><span>2026</span></div>
-<div class="x"><b>Diplomado en Venta Profesional</b><span>2025</span></div>
-<div><b>Diplomado y Programa de Especialización en Marketing Digital e IA</b><span>2024–2025</span></div>
-<div class="x"><b>Marketing Digital, Creación de Contenidos y Google Ads</b><span>2025</span></div>
-<div><b>Ventas por Redes Sociales<small>Programa de especialización y curso in company</small></b><span>2025–2026</span></div>
-<div class="x"><b>Gestión de Salones de Belleza, Barberías y Centros Estéticos</b><span>2026</span></div>
-<div class="x"><b>Programa de Negocios para Jóvenes</b><span>2026</span></div>
-<div class="x"><b>Gestión de Pequeñas y Medianas Empresas</b><span>2027</span></div>
-</div>
-<p class="cgrp">cursos, talleres y conferencias</p>
-<div class="clist">
-<div class="x"><b>Social Media Manager y Creación de Contenido · Community Manager Profesional</b><span>2024</span></div>
-<div class="x"><b>Talleres para emprendedores<small>Ventas en campaña navideña, fiestas patrias y manejo de redes</small></b><span>2023–2024</span></div>
-<div class="x"><b>Ponencias para asociados de la CCL<small>Generación de prospectos · Redes sociales</small></b><span>2023</span></div>
-<div><b>Congreso de Marketing y Ventas Connect 360<small>Workshop y segmento conversAcción</small></b><span>2024–2025</span></div>
-<div><b>Redes sociales que venden<small>Charla para empresarios de PRODUCE</small></b><span>2026</span></div>
-<div><b>Masterclass Marketing y Ventas con IA</b><span>2026</span></div>
-</div>
-<button class="btnd" id="morecursos" type="button" aria-expanded="false">Ver los 15 cursos y charlas</button>
 </div></div></div></section>
 
 <style>
@@ -453,7 +422,6 @@ v.addEventListener('error',noVid);v.querySelector&&v.addEventListener('stalled',
 fetch(v.currentSrc||v.src,{method:'HEAD'}).then(r=>{if(!r.ok)noVid();}).catch(()=>{});
 const vio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const p=v.play();p&&p.catch&&p.catch(()=>{});}else{v.pause();}}),{threshold:.4});vio.observe(v);
 b.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;const p=v.play();p&&p.catch&&p.catch(()=>{});}b.textContent=v.muted?'Activar sonido':'Silenciar';});
-const mc=document.getElementById('morecursos'),cw=mc.closest('.cursos');mc.addEventListener('click',()=>{const o=cw.classList.toggle('all');mc.textContent=o?'Ver menos':'Ver los 15 cursos y charlas';mc.setAttribute('aria-expanded',o);});
 const top=document.getElementById('top'),mb=document.getElementById('menu');mb.addEventListener('click',()=>{const o=top.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Cerrar':'Menú';});
 top.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{top.classList.remove('open');mb.setAttribute('aria-expanded',false);mb.textContent='Menú';}));
 
