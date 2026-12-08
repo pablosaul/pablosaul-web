@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pablo Saul · Estratega de contenido</title><meta name="claude:search" content="Sitio web de una sola página de un estratega de contenido y su agencia en Lima: enfoque, método de cinco fases, herramientas con IA, reel de trabajos, resultados 2026 con cifras animadas, audiencias y logos de clientes y cursos, charlas y conferencias. Diseño editorial azul noche y hueso con cifras grandes en rojo. Portafolio, landing de agencia de marketing de contenidos.">
+<style>
+/* VOICE: editorial, sobrio, seguro. IDEA: la propuesta comercial convertida en revista que se recorre con scroll.
+   PICTURE: cifras gigantes en rojo y la foto de Pablo sobre retícula. COLOUR/TYPE: noche #0E1220, hueso #EDE6D8, rojo solo en cifras; Inter Tight, Anton, Instrument Serif, JetBrains Mono.
+   LAYOUT: bandas a todo el ancho que alternan noche y hueso, contenido a 1240px, se apila en móvil. */
+@font-face{font-family:'Inter Tight';font-weight:500;src:url(assets/inter-tight-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'Inter Tight';font-weight:700;src:url(assets/inter-tight-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'Inter Tight';font-weight:900;src:url(assets/inter-tight-latin-900-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Anton;src:url(assets/anton-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'Instrument Serif';src:url(assets/instrument-serif-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'JetBrains Mono';font-weight:700;src:url(assets/jetbrains-mono-latin-700-normal.woff2) format("woff2");font-display:swap}
+:root{--noche:#0E1220;--noche2:#1A2033;--hueso:#EDE6D8;--hueso2:#E2D9C8;--piedra:#9A968C;--linea:#3A4157;--red:#E0282E;--disp:'Inter Tight',Arial,sans-serif;--num:Anton,Impact,sans-serif;--serif:'Instrument Serif',Georgia,serif;--mono:'JetBrains Mono',monospace;color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--noche);color:var(--hueso);font:17px/1.55 var(--disp);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(64px,9vw,128px) max(5vw,20px);position:relative}
+.band.h{background:var(--hueso);color:var(--noche)}
+.band.n2{background:var(--noche2)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--linea) 1px,transparent 1px),linear-gradient(90deg,var(--linea) 1px,transparent 1px);background-size:120px 120px;opacity:.28;pointer-events:none}
+.h .grid{background-image:linear-gradient(#CDC3AF 1px,transparent 1px),linear-gradient(90deg,#CDC3AF 1px,transparent 1px);opacity:.55}
+.k{font:700 14px var(--mono);letter-spacing:.14em;text-transform:lowercase;color:var(--piedra);display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.h .k{color:#6F6A60}
+.k::before{content:"";width:10px;height:10px;border-radius:5px;background:var(--red);flex:none}
+h1,h2,h3{font-weight:900;letter-spacing:-.045em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,60px);max-width:22ch}
+h3{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.03em;line-height:1.15}
+em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.01em}
+.lead{font-size:clamp(18px,1.6vw,21px);color:#B8B3A8;max-width:62ch;margin-top:18px}
+.h .lead{color:#474B57}
+.n{font-family:var(--num);font-weight:400;color:var(--red);line-height:1;font-variant-numeric:tabular-nums;letter-spacing:.005em}
+.src{font-size:14px;color:var(--piedra);margin-top:28px;max-width:90ch}
+.h .src{color:#6F6A60}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.1,1),transform .8s cubic-bezier(.2,.7,.1,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+
+<style>
+#top{position:sticky;top:0;z-index:50;background:rgba(14,18,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+#top .wrap{display:flex;align-items:center;gap:24px;height:64px;padding:0 max(5vw,20px);max-width:none}
+.wm{font:900 26px var(--disp);letter-spacing:-.055em;text-transform:lowercase;text-decoration:none}
+#top nav{display:flex;gap:6px;margin-left:auto;overflow-x:auto}
+#top nav a{font:700 15px var(--disp);text-decoration:none;color:#B8B3A8;padding:10px 12px;border-radius:999px;white-space:nowrap}
+#top nav a:hover,#top nav a:focus-visible{color:var(--hueso);background:var(--noche2);outline:none}
+#top .ig{font:700 13px var(--mono);letter-spacing:.1em;color:var(--piedra);text-decoration:none;white-space:nowrap}
+@media(max-width:860px){#top nav{display:none}#top .ig{margin-left:auto}}
+</style>
+<header id="top"><div class="wrap"><a class="wm" href="#inicio">pablo saul</a><nav aria-label="Secciones"><a href="#enfoque">Enfoque</a><a href="#metodo">Método</a><a href="#herramientas">Herramientas</a><a href="#resultados">Resultados</a><a href="#clientes">Clientes</a><a href="#cursos">Cursos</a></nav><a class="ig" href="https://www.instagram.com/pablosaul.am/">@PABLOSAUL.AM</a></div></header>
+
+<style>
+#inicio{min-height:calc(100svh - 64px);display:flex;align-items:center;overflow:hidden}
+#inicio .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:end;width:100%;position:relative}
+#inicio h1{font-size:clamp(48px,8.2vw,112px);line-height:.98}
+#inicio .ghost{position:absolute;right:-6vw;top:-4vw;font:clamp(220px,34vw,560px)/1 var(--num);color:transparent;-webkit-text-stroke:2px rgba(224,40,46,.28);pointer-events:none;animation:drift 10s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-40px,20px)}}
+.pill{display:inline-block;font:700 14px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:10px 18px;margin-bottom:28px}
+.hero-ph{position:relative;align-self:center}
+.hero-ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;box-shadow:0 30px 60px rgba(14,18,32,.25)}
+.hero-ph::after{content:"Estratega de contenido · Lima";position:absolute;left:16px;bottom:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px 12px}
+@media(max-width:860px){#inicio .wrap{grid-template-columns:1fr;gap:36px}.hero-ph{max-width:520px;width:100%;margin:0 auto}}
+#cifras{padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px)}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.big3>div{padding:8px clamp(16px,2.5vw,40px);border-left:1px solid var(--linea)}
+.big3>div:first-child{border-left:0;padding-left:0}
+.big3 .n{font-size:clamp(52px,6.4vw,104px);white-space:nowrap;letter-spacing:-.01em}
+.big3 p:not(.n){font-size:clamp(16px,1.5vw,20px);font-weight:700;color:#D9D3C6;margin-top:12px;max-width:24ch}
+@media(max-width:860px){.big3{grid-template-columns:1fr}.big3>div{border-left:0;border-top:1px solid var(--linea);padding:28px 0}.big3>div:first-child{border-top:0;padding-top:0}.big3 .n{font-size:clamp(56px,17vw,96px)}}
+</style>
+<section class="band h" id="inicio"><div class="grid"></div><div class="wrap">
+<p class="ghost" aria-hidden="true">2027</p>
+<div class="rv">
+<p class="pill">Estrategia · Contenido · IA · Lima</p>
+<h1>Ideas que conectan con <em>personas</em></h1>
+<p class="lead">Estrategia y gestión de contenido en redes sociales. Partimos de lo que pasa hoy en la calle, lo cruzamos con lo que tu marca quiere decir y lo medimos todo.</p>
+</div>
+<div class="hero-ph rv"><img src="assets/pablo-retrato.jpg" alt="Pablo Saul, estratega de contenido"></div>
+</div></section>
+
+<section class="band" id="cifras"><div class="wrap">
+<p class="k rv">En números</p>
+<div class="big3 rv">
+<div><p class="n" data-to="400" data-pre="+">+400</p><p>marcas trabajadas en nuestra trayectoria</p></div>
+<div><p class="n" data-to="14577043">14,577,043</p><p>visualizaciones del contenido en 2026</p></div>
+<div><p class="n" data-to="831570">831,570</p><p>seguidores en las cuentas que gestionamos hoy</p></div>
+</div></div></section>
+
+<style>
+.quien{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:64px;align-items:start}
+.quien .role{font-size:22px;font-weight:700;margin-top:10px}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mini div{background:var(--noche2);padding:24px;border-radius:4px}
+.mini .n{font-size:clamp(28px,2.8vw,40px);white-space:nowrap}
+.mini p:not(.n){font-size:15px;font-weight:700;color:#B8B3A8;margin-top:8px}
+@media(max-width:860px){.quien{grid-template-columns:1fr;gap:32px}}
+</style>
+<section class="band" id="quien"><div class="wrap quien">
+<div class="rv"><p class="k">Quién está detrás</p><h2>Pablo Saul Alvarado</h2><p class="role">Content marketing strategist · fundador de la agencia Don Juan</p>
+<p class="lead">Comunicador especializado en la gestión de estrategias de contenido, con estudios en gestión de contenidos en Colombia, Brasil y Perú. Creador de programas de emprendimiento y capacitación para Latinoamérica y facilitador en la Cámara de Comercio de Lima, en el programa de Ventas Digitales.</p></div>
+<div class="mini rv"><div><p class="n" data-to="15500">15,500</p><p>Instagram</p></div><div><p class="n" data-to="35000">35,000</p><p>TikTok</p></div><div><p class="n" data-to="14" data-suf=" años">14 años</p><p>de experiencia</p></div></div>
+</div></section>
+
+<style>
+.prob{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.pc{background:var(--hueso2);border-radius:4px;padding:32px;display:flex;flex-direction:column;gap:10px}
+.pc .n{font-size:clamp(56px,6vw,88px);color:#B81D23}
+.pc p.d{font-size:17px;font-weight:600;color:#474B57}
+.pc .s{font-size:13px;color:#6F6A60;margin-top:auto;padding-top:10px}
+.pyr{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.pyr div{display:grid;grid-template-columns:56px 1fr;align-items:baseline;gap:10px;font-size:16px;font-weight:700}
+.pyr b{font-family:var(--num);font-weight:400;font-size:28px;color:#B81D23}
+@media(max-width:860px){.prob{grid-template-columns:1fr}}
+</style>
+<section class="band h" id="problema"><div class="wrap">
+<p class="k rv">El punto de partida</p>
+<h2 class="rv">Casi todas las marcas le hablan solo al que ya va a <em>comprar</em></h2>
+<div class="prob">
+<div class="pc rv"><p class="n">10%</p><p class="d">de la gente está cerca de comprar. El contenido de venta solo le habla a ellos.</p>
+<div class="pyr"><div><b>3%</b>está comprando ahora</div><div><b>7%</b>está abierto a comprar</div><div><b>90%</b>no lo piensa, cree o sabe que no le interesa… por ahora</div></div>
+<p class="s">Fuente: Chet Holmes, «The Ultimate Sales Machine» (pirámide del comprador).</p></div>
+<div class="pc rv"><p class="n">42.7%</p><p class="d">de lo que publican las marcas habla de su producto. Solo el <b style="color:#B81D23">4.7%</b> enseña algo útil a su cliente.</p>
+<p class="s">Fuente: Metricool, estudio de redes sociales y ecommerce 2026 (marcas de ecommerce).</p></div>
+<div class="pc rv"><p class="n" data-to="131" data-pre="+" data-suf="%">+131%</p><p class="d">más probabilidad de comprarle a la marca que primero te educó. El 83.6% eligió a la marca que le enseñó algo.</p>
+<p class="s">Fuente: Conductor, estudio con 500 consumidores sobre contenido educativo (2017).</p></div>
+</div></div></section>
+
+<style>
+.venn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:40px}
+.venn svg{width:100%;height:auto}
+.tools{display:grid;gap:16px}
+.tool{display:flex;gap:18px;align-items:flex-start;background:var(--noche2);padding:22px 24px;border-radius:4px}
+.dot{width:52px;height:52px;border-radius:26px;background:var(--hueso);color:var(--noche);display:flex;align-items:center;justify-content:center;flex:none}
+.ic{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tool p{color:#B8B3A8;font-size:16px;margin-top:4px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:72px;border-top:1px solid var(--linea)}
+.flow div{padding:26px 22px 0 0;position:relative}
+.flow .st{font:400 44px var(--num);color:var(--hueso)}
+.flow div:last-child .st,.flow div:last-child h3{color:var(--red)}
+.flow p{color:#B8B3A8;font-size:16px;margin-top:8px}
+.note{display:inline-block;margin-top:40px;background:var(--hueso);color:var(--noche);font-weight:800;font-size:clamp(17px,1.7vw,21px);padding:14px 26px;border-radius:999px}
+@media(max-width:860px){.venn{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+</style>
+<section class="band" id="enfoque"><div class="wrap">
+<p class="k rv">Nuestro enfoque</p>
+<h2 class="rv">Partimos de lo que pasa hoy en la calle, no solo de lo que la marca quiere <em>decir</em></h2>
+<div class="venn">
+<svg class="rv" viewBox="0 0 560 360" role="img" aria-label="Dos círculos que se cruzan: lo que pasa hoy en la calle y lo que la marca quiere decir; en el cruce, nuestro contenido">
+<circle cx="200" cy="180" r="150" fill="#1A2033" stroke="#EDE6D8" stroke-width="3"/><circle cx="360" cy="180" r="150" fill="#1A2033" stroke="#EDE6D8" stroke-width="3" fill-opacity=".6"/>
+<path d="M280 53 A150 150 0 0 1 280 307 A150 150 0 0 1 280 53Z" fill="#E0282E"/>
+<text x="140" y="172" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="20" text-anchor="middle">Lo que pasa</text><text x="140" y="198" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="20" text-anchor="middle">en la calle</text>
+<text x="420" y="172" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="20" text-anchor="middle">Lo que la marca</text><text x="420" y="198" fill="#EDE6D8" font-family="Inter Tight,Arial" font-weight="700" font-size="20" text-anchor="middle">quiere decir</text>
+<text x="280" y="176" fill="#0E1220" font-family="Inter Tight,Arial" font-weight="900" font-size="17" text-anchor="middle">Nuestro</text><text x="280" y="198" fill="#0E1220" font-family="Inter Tight,Arial" font-weight="900" font-size="17" text-anchor="middle">contenido</text>
+</svg>
+<div class="tools rv">
+<div class="tool"><div class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><div><h3>Tendencias</h3><p>Leemos la conversación real antes de proponer un tema.</p></div></div>
+<div class="tool"><div class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16v4M17 18h4"/></svg></div><div><h3>Inteligencia artificial</h3><p>La usamos en investigación, producción y análisis.</p></div></div>
+<div class="tool"><div class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></div><div><h3>Creatividad</h3><p>Ideas pensadas para que la gente se detenga a mirar.</p></div></div>
+</div></div>
+<div class="flow rv">
+<div><p class="st">01</p><h3>Problema</h3><p>Nombramos lo que le pasa y todavía no reconoce.</p></div>
+<div><p class="st">02</p><h3>Consecuencia</h3><p>Mostramos lo que le cuesta no resolverlo.</p></div>
+<div><p class="st">03</p><h3>Necesidad</h3><p>En su mente se activa: «tengo que resolver esto».</p></div>
+<div><p class="st">04</p><h3>Lealtad</h3><p>Le compra a quien se lo explicó primero.</p></div>
+</div>
+<p class="note rv">Tu cliente consume el contenido y te compra por lealtad, no por descuento.</p>
+</div></section>
+
+<style>
+.ciclo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:center;margin-top:48px}
+.ciclo svg{width:100%;height:auto;max-width:520px;justify-self:center}
+.fases{display:grid;gap:0;border-top:2px solid var(--noche)}
+.fases>div{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid #CDC3AF;align-items:baseline}
+.fases b{font:400 40px var(--num);color:#B81D23}
+.fases p{color:#474B57;font-size:16px;margin-top:4px}
+@media(max-width:860px){.ciclo{grid-template-columns:1fr}}
+</style>
+<section class="band h" id="metodo"><div class="grid"></div><div class="wrap" style="position:relative">
+<p class="k rv">Cómo trabajamos</p>
+<h2 class="rv">Del diagnóstico a un ciclo <em>continuo</em></h2>
+<div class="ciclo">
+<svg class="rv" viewBox="0 0 470 420" role="img" aria-label="Ciclo: 01 diagnóstico como entrada; luego 02 estrategia, 03 táctica, 04 acción y 05 medición en círculo">
+<circle cx="300" cy="210" r="130" fill="none" stroke="#0E1220" stroke-width="6" stroke-dasharray="40 14"/>
+<line x1="78" y1="210" x2="150" y2="210" stroke="#E0282E" stroke-width="6"/><polygon points="160,210 146,200 146,220" fill="#E0282E"/>
+<circle r="10" fill="#E0282E"><animateMotion dur="8s" repeatCount="indefinite" path="M170 210 A130 130 0 1 1 430 210 A130 130 0 1 1 170 210"/></circle>
+<g font-family="Anton,Impact" font-size="30" text-anchor="middle">
+<circle cx="42" cy="210" r="36" fill="#EDE6D8" stroke="#E0282E" stroke-width="5"/><text x="42" y="221" fill="#B81D23">01</text>
+<circle cx="170" cy="210" r="30" fill="#0E1220"/><text x="170" y="221" fill="#EDE6D8">02</text>
+<circle cx="300" cy="80" r="30" fill="#0E1220"/><text x="300" y="91" fill="#EDE6D8">03</text>
+<circle cx="430" cy="210" r="30" fill="#0E1220"/><text x="430" y="221" fill="#EDE6D8">04</text>
+<circle cx="300" cy="340" r="30" fill="#E0282E"/><text x="300" y="351" fill="#0E1220">05</text></g>
+<g font-family="Inter Tight,Arial" font-weight="700" font-size="15" fill="#474B57" text-anchor="middle">
+<text x="42" y="268">diagnóstico</text><text x="206" y="266" text-anchor="start">estrategia</text><text x="300" y="38">táctica</text><text x="394" y="266" text-anchor="end">acción</text><text x="300" y="392">medición</text></g>
+<text x="300" y="206" text-anchor="middle" font-family="Inter Tight,Arial" font-weight="900" font-size="20" fill="#0E1220">se mide y</text><text x="300" y="230" text-anchor="middle" font-family="Inter Tight,Arial" font-weight="900" font-size="20" fill="#0E1220">se vuelve a empezar</text>
+</svg>
+<div class="fases rv">
+<div><b>01</b><div><h3>Diagnóstico</h3><p>El punto de partida: cómo está la marca hoy.</p></div></div>
+<div><b>02</b><div><h3>Estrategia</h3><p>Levantar información y desarrollar conceptos.</p></div></div>
+<div><b>03</b><div><h3>Táctica</h3><p>Plataformas y medios por usar.</p></div></div>
+<div><b>04</b><div><h3>Acción</h3><p>Horarios y tendencias aplicadas.</p></div></div>
+<div><b>05</b><div><h3>Medición</h3><p>Análisis de resultados con KPIs.</p></div></div>
+</div></div></div></section>
+
+<style>
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
+.cd{background:var(--noche2);border-radius:4px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.cd .nn{font:400 44px var(--num);color:var(--red)}
+.cd ul{list-style:none;display:grid;gap:0}
+.cd li{border-top:1px solid var(--linea);padding:11px 0 11px 30px;position:relative;font-size:16px;color:#D9D3C6}
+.cd li::before{content:"";position:absolute;left:4px;top:17px;width:12px;height:7px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(-45deg)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.chip{font-weight:700;font-size:16px;border:1.5px solid var(--linea);padding:8px 18px;border-radius:999px;color:#D9D3C6}
+@media(max-width:960px){.cols3{grid-template-columns:1fr}}
+</style>
+<section class="band" id="servicio"><div class="wrap">
+<p class="k rv">Qué recibe tu marca</p>
+<h2 class="rv">Estrategia, contenido y acompañamiento <em>mes a mes</em></h2>
+<div class="cols3">
+<div class="cd rv"><p class="nn">01</p><h3>Valoración de identidad</h3><ul><li>Evaluación de la marca en LinkedIn, Instagram y Google</li><li>Búsquedas de palabras clave</li><li>Interacciones</li><li>Competencia y posicionamiento en redes</li><li>Resumen de acciones de mejora</li><li>Actualización del manual de marca</li></ul></div>
+<div class="cd rv"><p class="nn">02</p><h3>Estrategia de contenidos</h3><ul><li>Objetivos de comunicación y comerciales</li><li>Buyer content y buyer persona</li><li>Adaptación del brand book</li><li>Protocolo de crisis</li><li>Pilares de contenido: viral, valor y educativo</li><li>Alianzas y creación de redes sociales</li></ul></div>
+<div class="cd rv"><p class="nn">03</p><h3>Gestión y producción</h3><ul><li>Sesiones de grabación y participación en eventos</li><li>Ideas, producción, post producción y programación</li><li>Soporte en diseño gráfico</li><li>Acompañamiento en ads en Meta</li><li>Capacitación de personal</li><li>Una presentación mensual de resultados</li></ul></div>
+</div>
+<div class="chips rv"><span class="chip">Facebook</span><span class="chip">Instagram</span><span class="chip">TikTok</span><span class="chip">YouTube</span><span class="chip">LinkedIn</span><span class="chip">Viralidad</span><span class="chip">Alcance</span><span class="chip">Reputación</span><span class="chip">Autoridad</span><span class="chip">Fidelización</span><span class="chip">Leads</span></div>
+</div></section>
+
+<style>
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:48px}
+.app{background:var(--hueso2);border-radius:4px;padding:22px 18px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.phone{width:min(100%,200px);aspect-ratio:236/510;border-radius:26px;background:var(--noche);padding:7px;box-shadow:0 16px 36px rgba(14,18,32,.22)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:20px}
+.app p{font-size:15px;color:#474B57}
+.app .st{margin-top:auto;font-size:14px;font-weight:800;display:flex;gap:8px;align-items:center;justify-content:center;color:var(--noche)}
+.app .st i{width:10px;height:10px;border-radius:5px;background:var(--red);flex:none}
+@media(max-width:960px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.apps{grid-template-columns:1fr}}
+</style>
+<section class="band h" id="herramientas"><div class="wrap">
+<p class="k rv">2027: del contenido a la herramienta</p>
+<h2 class="rv">La estrategia no se queda en el post: construimos herramientas con <em>IA</em></h2>
+<div class="apps">
+<div class="app rv"><div class="phone"><img src="assets/app-facial.jpg" alt="Pantalla del análisis facial con IA" loading="lazy"></div><h3>Análisis facial con IA</h3><p>Una selfie y recibe su diagnóstico estético.</p><p class="st"><i></i>Conciencia: ve un problema que no veía</p></div>
+<div class="app rv"><div class="phone"><img src="assets/app-paleta.jpg" alt="Mapa de puntos de venta por distrito" loading="lazy"></div><h3>Mapa de puntos de venta</h3><p>Elige su distrito y ve dónde comprar.</p><p class="st"><i></i>Conversión: «¿dónde compro ya?»</p></div>
+<div class="app rv"><div class="phone"><img src="assets/app-encuesta.jpg" alt="Encuesta por QR de una cafetería" loading="lazy"></div><h3>Encuesta y dashboard</h3><p>QR en la mesa y resultados en tiempo real.</p><p class="st"><i></i>Lealtad: el cliente se siente escuchado</p></div>
+<div class="app rv"><div class="phone"><img src="assets/app-tauro.jpg" alt="Marcador de partidas de billar" loading="lazy"></div><h3>Marcador de partidas</h3><p>Lleva su juego desde el celular, por QR.</p><p class="st"><i></i>Experiencia: vuelve y comparte su resultado</p></div>
+</div></div></section>
+
+<style>
+.reel{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:56px;align-items:center}
+.vframe{width:min(100%,380px);aspect-ratio:9/16;justify-self:center;border-radius:36px;background:#05070D;padding:10px;border:2px solid var(--linea);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.vframe video{width:100%;height:100%;object-fit:cover;border-radius:27px;display:block}
+.btn{font:800 17px var(--disp);color:var(--hueso);background:var(--red);border:0;border-radius:999px;padding:14px 28px;cursor:pointer;margin-top:28px;min-height:48px}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:860px){.reel{grid-template-columns:1fr}}
+</style>
+<section class="band n2" id="reel"><div class="wrap reel">
+<div class="rv"><p class="k">Contenido en acción</p><h2>Así se ve el contenido que <em>hacemos</em></h2><p class="lead">Piezas reales de las marcas que gestionamos: ideas que nacen de lo que pasa en la calle, producidas para que la gente se detenga a mirar.</p><button class="btn" id="snd" type="button">Activar sonido</button></div>
+<div class="vframe rv"><video id="reelv" src="assets/reel-v2.mp4" poster="assets/reel-v2-poster.jpg" muted loop playsinline preload="metadata"></video></div>
+</div></section>
+
+<style>
+.big{font-size:clamp(64px,13vw,200px);margin-top:12px}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;border-top:2px solid #B8B3A8}
+.kp div{padding:20px 20px 0 0}
+.kp .n{font-size:clamp(36px,4vw,60px)}
+.kp p:not(.n){font-size:15px;font-weight:600;color:#B8B3A8;margin-top:8px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;margin-top:80px}
+.bars{display:grid;gap:14px;margin-top:20px}
+.br{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) auto;gap:14px;align-items:center}
+.br b{font-size:15px;line-height:1.2}.br b small{display:block;font:700 11px var(--mono);letter-spacing:.08em;color:var(--piedra);text-transform:lowercase}
+.br .t{height:24px;background:var(--noche2);border-radius:2px;overflow:hidden}
+.br .f{height:100%;width:var(--w);background:#B8B3A8;transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.7,.1,1)}
+.in .br .f{transform:none}
+.br .f.hot{background:var(--red)}
+.br .n{font-size:26px;text-align:right;white-space:nowrap}
+.bh{font:700 13px var(--mono);letter-spacing:.12em;color:var(--piedra);text-transform:lowercase}
+table{width:100%;border-collapse:collapse;margin-top:20px}
+th{font:700 12px var(--mono);letter-spacing:.1em;text-transform:lowercase;color:var(--piedra);text-align:left;padding:0 10px 10px 0;border-bottom:1px solid var(--linea)}
+td{padding:12px 10px 12px 0;border-bottom:1px solid var(--linea);font-size:15px;vertical-align:baseline}
+td.n{font-size:24px;text-align:right;white-space:nowrap;padding-right:0}
+th:last-child{text-align:right;padding-right:0}
+td small{display:block;color:var(--piedra);font-size:13px}
+@media(max-width:960px){.split{grid-template-columns:1fr}.kp{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}}
+</style>
+<section class="band" id="resultados"><div class="wrap">
+<p class="k rv">Resultados 2026</p>
+<p class="n big rv" data-to="14577043" data-pre="+">+14,577,043</p>
+<h2 class="rv" style="margin-top:8px">visualizaciones del contenido de las marcas que <em>gestionamos</em></h2>
+<div class="kp rv">
+<div><p class="n" data-to="670980">670,980</p><p>interacciones</p></div>
+<div><p class="n" data-to="2881">2,881</p><p>piezas publicadas</p></div>
+<div><p class="n" data-to="102362" data-pre="+">+102,362</p><p>visitas a perfiles y páginas</p></div>
+<div><p class="n" data-to="44952" data-pre="+">+44,952</p><p>seguidores nuevos</p></div>
+</div>
+<div class="split">
+<div class="rv"><h3>Cuentas que crecieron con nosotros</h3>
+<table><thead><tr><th>Marca</th><th>Antes → ahora</th><th>Variación</th></tr></thead><tbody>
+<tr><td>Café Propósito<small>TikTok · gastronomía</small></td><td class="n" style="text-align:left">46 → 25,264</td><td class="n">×549</td></tr>
+<tr><td>Escuelas del Mundo<small>TikTok · educación</small></td><td class="n" style="text-align:left">50 → 2,362</td><td class="n">×47</td></tr>
+<tr><td>Escuelas del Mundo<small>Instagram · educación</small></td><td class="n" style="text-align:left">864 → 2,320</td><td class="n">+169%</td></tr>
+<tr><td>Dr. Francisco Calizaya<small>TikTok · salud</small></td><td class="n" style="text-align:left">825 → 1,689</td><td class="n">+105%</td></tr>
+<tr><td>El Gran Tauro<small>TikTok · entretenimiento</small></td><td class="n" style="text-align:left">5,473 → 7,429</td><td class="n">+36%</td></tr>
+<tr><td>AEI Ingenieros<small>LinkedIn · industrial B2B</small></td><td class="n" style="text-align:left">162 → 204</td><td class="n">+26%</td></tr>
+<tr><td>HVH Inmuebles<small>Facebook · inmobiliario</small></td><td class="n" style="text-align:left">408 → 508</td><td class="n">+25%</td></tr>
+</tbody></table></div>
+<div class="rv"><h3>Un solo contenido puede llegar a medio millón</h3>
+<div class="bars"><p class="bh">vistas de la pieza más vista de cada marca</p>
+<div class="br"><b>Café Propósito<small>tiktok</small></b><div class="t"><div class="f hot" style="--w:100%"></div></div><span class="n">562,268</span></div>
+<div class="br"><b>El Gran Tauro<small>tiktok</small></b><div class="t"><div class="f" style="--w:60.2%"></div></div><span class="n">338,378</span></div>
+<div class="br"><b>La Espátula Verde<small>tiktok</small></b><div class="t"><div class="f" style="--w:56.8%"></div></div><span class="n">319,473</span></div>
+<div class="br"><b>Nua Baby<small>facebook</small></b><div class="t"><div class="f" style="--w:48.6%"></div></div><span class="n">273,271</span></div>
+<div class="br"><b>Dr. Calizaya<small>tiktok</small></b><div class="t"><div class="f" style="--w:6.1%"></div></div><span class="n">34,213</span></div>
+</div>
+<div class="bars" style="margin-top:40px"><p class="bh">visualizaciones por red</p>
+<div class="br"><b>TikTok</b><div class="t"><div class="f hot" style="--w:100%"></div></div><span class="n">6,087,008</span></div>
+<div class="br"><b>Facebook</b><div class="t"><div class="f" style="--w:74%"></div></div><span class="n">4,503,902</span></div>
+<div class="br"><b>Instagram</b><div class="t"><div class="f" style="--w:63.8%"></div></div><span class="n">3,883,028</span></div>
+<div class="br"><b>LinkedIn</b><div class="t"><div class="f" style="--w:1.7%"></div></div><span class="n">102,279</span></div>
+</div></div>
+</div>
+<p class="src rv">Fuente: Metricool, 13 marcas activas, del 1 de enero al 7 de diciembre de 2026 (o desde el inicio del servicio de cada marca). Visualizaciones = impresiones o vistas por publicación, sin historias. Las visitas no incluyen Instagram, que ya no entrega ese dato.</p>
+</div></section>
+
+<style>
+.aud{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;margin-top:40px;align-items:start}
+.aud .n{color:#B81D23}
+.h .br .t{background:var(--hueso2)}.h .br .f{background:#474B57}.h .br .f.hot{background:var(--red)}.h .br .n{color:#B81D23}.h .bh{color:#6F6A60}
+.segs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.seg{background:var(--hueso2);padding:22px 24px;border-radius:4px}
+.seg .n{font-size:clamp(30px,3vw,42px);margin:6px 0}
+.seg p:not(.n){font-size:15px;color:#474B57;font-weight:600}
+.rub{margin-top:56px}
+@media(max-width:860px){.aud{grid-template-columns:1fr}.segs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.segs{grid-template-columns:1fr}}
+</style>
+<section class="band h" id="audiencia"><div class="wrap">
+<p class="k rv">Audiencias y rubros</p>
+<h2 class="rv">Llegamos al segmento que cada negocio <em>necesita</em></h2>
+<div class="aud">
+<div class="rv"><p class="n" style="font-size:clamp(72px,9vw,128px)">80%</p><p style="font-weight:700;color:#474B57">de los seguidores tiene entre 25 y 54 años</p><p class="n" style="font-size:clamp(48px,6vw,84px);margin-top:28px">81%</p><p style="font-weight:700;color:#474B57">son mujeres</p></div>
+<div class="bars rv"><p class="bh">edad de los seguidores en instagram (384,818 seguidores, 9 cuentas)</p>
+<div class="br"><b>18–24</b><div class="t"><div class="f" style="--w:5.1%"></div></div><span class="n">1.8%</span></div>
+<div class="br"><b>25–34</b><div class="t"><div class="f" style="--w:67.1%"></div></div><span class="n">23.5%</span></div>
+<div class="br"><b>35–44</b><div class="t"><div class="f hot" style="--w:100%"></div></div><span class="n">35.0%</span></div>
+<div class="br"><b>45–54</b><div class="t"><div class="f" style="--w:60.9%"></div></div><span class="n">21.3%</span></div>
+<div class="br"><b>55–64</b><div class="t"><div class="f" style="--w:34.3%"></div></div><span class="n">12.0%</span></div>
+<div class="br"><b>65+</b><div class="t"><div class="f" style="--w:18%"></div></div><span class="n">6.3%</span></div>
+</div></div>
+<div class="segs">
+<div class="seg rv"><h3>Nua Baby</h3><p class="n">86% mujeres</p><p>87% entre 25 y 44 años</p></div>
+<div class="seg rv"><h3>El Gran Tauro</h3><p class="n">87% hombres</p><p>71% entre 25 y 44 años</p></div>
+<div class="seg rv"><h3>HVH Inmuebles</h3><p class="n">57% de 35–54</p><p>48% hombres, 35% mujeres</p></div>
+<div class="seg rv"><h3>Escuelas del Mundo</h3><p class="n">78% mujeres</p><p>42% entre 45 y 54 años</p></div>
+<div class="seg rv"><h3>Dr. Calizaya</h3><p class="n">68% de 35–54</p><p>45% hombres, 36% mujeres</p></div>
+<div class="seg rv"><h3>Café Propósito</h3><p class="n">75% mujeres</p><p>60% entre 25 y 44 años</p></div>
+</div>
+<div class="bars rub rv"><p class="bh">visualizaciones por rubro</p>
+<div class="br"><b>Gastronomía</b><div class="t"><div class="f hot" style="--w:100%"></div></div><span class="n">7.14M</span></div>
+<div class="br"><b>Retail infantil</b><div class="t"><div class="f" style="--w:78.7%"></div></div><span class="n">5.62M</span></div>
+<div class="br"><b>Entretenimiento</b><div class="t"><div class="f" style="--w:14.3%"></div></div><span class="n">1.02M</span></div>
+<div class="br"><b>Educación</b><div class="t"><div class="f" style="--w:3.8%"></div></div><span class="n">273,199</span></div>
+<div class="br"><b>Inmobiliario</b><div class="t"><div class="f" style="--w:2.8%"></div></div><span class="n">200,103</span></div>
+<div class="br"><b>Salud</b><div class="t"><div class="f" style="--w:2%"></div></div><span class="n">144,245</span></div>
+<div class="br"><b>Otros rubros<small>ong · b2b · marca personal</small></b><div class="t"><div class="f" style="--w:2.3%"></div></div><span class="n">167,060</span></div>
+</div>
+<p class="src rv">Seguidores de Instagram por edad y género, diciembre de 2026. Fuente: Metricool.</p>
+</div></section>
+
+<style>
+.logos{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px;margin-top:48px}
+.logos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px;filter:grayscale(1) contrast(1.05);transition:filter .3s,transform .3s}
+.logos img:hover{filter:none;transform:scale(1.05)}
+.more{aspect-ratio:1;background:var(--red);color:var(--hueso);border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.more b{font:400 clamp(28px,3vw,44px) var(--num)}.more span{font-size:12px;font-weight:700}
+@media(max-width:960px){.logos{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:520px){.logos{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section class="band" id="clientes"><div class="wrap">
+<p class="k rv">Confían en nosotros</p>
+<h2 class="rv">Clientes y <em>alianzas</em></h2>
+<div class="logos rv" id="logos"></div>
+</div></section>
+
+<style>
+.cursos{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start;margin-top:48px}
+.stage{position:relative}
+.stage img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 42%;border-radius:4px}
+.stage p{position:absolute;left:16px;bottom:16px;right:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px 12px;width:max-content;max-width:calc(100% - 32px)}
+.formats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:32px}
+.formats div{background:var(--hueso2);padding:18px 20px;border-radius:4px}
+.formats h3{font-size:20px}.formats p{font-size:14px;color:#474B57;margin-top:6px}
+.clist{display:grid;gap:0;border-top:2px solid var(--noche)}
+.clist>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:14px 0;border-bottom:1px solid #CDC3AF;align-items:baseline}
+.clist b{font-size:16px;line-height:1.35}.clist small{display:block;font-size:13px;color:#6F6A60;font-weight:600;margin-top:2px}
+.clist span{font:400 22px var(--num);color:#B81D23;white-space:nowrap}
+.cgrp{font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;color:#6F6A60;margin:26px 0 8px}
+.cgrp:first-of-type{margin-top:0}
+@media(max-width:860px){.cursos{grid-template-columns:1fr}.stage{max-width:520px}.formats{grid-template-columns:1fr}}
+</style>
+<section class="band h" id="cursos"><div class="wrap">
+<p class="k rv">También en el escenario</p>
+<h2 class="rv">Cursos, charlas y <em>conferencias</em></h2>
+<p class="lead rv">Además de la agencia, formo equipos y emprendedores en marketing digital, ventas por redes sociales, creación de contenido e inteligencia artificial. Desde 2023 soy docente del Centro de Capacitación de la Cámara de Comercio de Lima.</p>
+<div class="cursos">
+<div class="stage rv"><img src="assets/pablo-escenario.jpg" alt="Pablo Saul dando una conferencia en un escenario" loading="lazy"><p>«Tu historia es el único producto que nadie puede copiar»</p></div>
+<div class="rv">
+<div class="formats"><div><h3>Cursos y diplomados</h3><p>Programas de varias sesiones, virtuales o presenciales.</p></div><div><h3>Charlas y talleres</h3><p>Sesiones de 2 a 4 horas para equipos y emprendedores.</p></div><div><h3>Conferencias</h3><p>Ponencias para congresos y eventos corporativos.</p></div></div>
+<p class="cgrp">diplomados y programas de especialización · CCL</p>
+<div class="clist">
+<div><b>Diplomado en Gerencia de Ventas<small>Herramientas digitales, ventas digitales y LinkedIn</small></b><span>2025–2026</span></div>
+<div><b>Diplomado en Gerencia Comercial</b><span>2026</span></div>
+<div><b>Diplomado en Venta Profesional</b><span>2025</span></div>
+<div><b>Diplomado y Programa de Especialización en Marketing Digital e IA</b><span>2024–2025</span></div>
+<div><b>Marketing Digital, Creación de Contenidos y Google Ads</b><span>2025</span></div>
+<div><b>Ventas por Redes Sociales<small>Programa de especialización y curso in company</small></b><span>2025–2026</span></div>
+<div><b>Gestión de Salones de Belleza, Barberías y Centros Estéticos</b><span>2026</span></div>
+<div><b>Programa de Negocios para Jóvenes</b><span>2026</span></div>
+<div><b>Gestión de Pequeñas y Medianas Empresas</b><span>2027</span></div>
+</div>
+<p class="cgrp">cursos, talleres y conferencias</p>
+<div class="clist">
+<div><b>Social Media Manager y Creación de Contenido · Community Manager Profesional</b><span>2024</span></div>
+<div><b>Talleres para emprendedores<small>Ventas en campaña navideña, fiestas patrias y manejo de redes</small></b><span>2023–2024</span></div>
+<div><b>Ponencias para asociados de la CCL<small>Generación de prospectos · Redes sociales</small></b><span>2023</span></div>
+<div><b>Congreso de Marketing y Ventas Connect 360<small>Workshop y segmento conversAcción</small></b><span>2024–2025</span></div>
+<div><b>Redes sociales que venden<small>Charla para empresarios de PRODUCE</small></b><span>2026</span></div>
+<div><b>Masterclass Marketing y Ventas con IA</b><span>2026</span></div>
+</div>
+</div></div></div></section>
+
+<style>
+#cierre{overflow:hidden;min-height:80svh;display:flex;align-items:center}
+#cierre .wm2{position:absolute;left:0;right:0;bottom:-2vw;text-align:center;font:900 clamp(90px,20vw,300px)/1 var(--disp);letter-spacing:-.055em;color:transparent;-webkit-text-stroke:1.5px var(--linea);white-space:nowrap;pointer-events:none}
+#cierre h2{font-size:clamp(44px,8vw,120px);max-width:16ch}
+.blink{display:inline-block;width:12px;height:12px;border-radius:6px;background:var(--red);animation:bl 1.1s steps(2,start) infinite;margin-right:12px;vertical-align:middle}
+@keyframes bl{to{visibility:hidden}}
+.contact{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-top:40px}
+.contact a{font-size:clamp(22px,2.6vw,34px);font-weight:800;text-decoration:none}
+#copy{font:800 16px var(--disp);color:var(--noche);background:var(--hueso);border:0;border-radius:999px;padding:12px 24px;cursor:pointer;min-height:48px}
+#copy:focus-visible{outline:3px solid #fff;outline-offset:3px}
+footer{padding:28px max(5vw,20px);border-top:1px solid var(--linea);display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font:700 13px var(--mono);letter-spacing:.1em;color:var(--piedra);text-transform:lowercase}
+</style>
+<section class="band" id="cierre"><div class="grid"></div><p class="wm2" aria-hidden="true">pablo saul</p><div class="wrap" style="position:relative;width:100%">
+<p class="k" style="color:var(--hueso)"><span class="blink"></span>Siguiente paso</p>
+<h2 class="rv">Empecemos por el diagnóstico de tu marca</h2>
+<div class="contact rv"><a href="mailto:hola@pablosaul.com">hola@pablosaul.com</a><button id="copy" type="button">Copiar correo</button></div>
+</div></section>
+<footer><span>pablo saul · estratega de contenido · agencia don juan</span><span>lima · perú · 2027</span></footer>
+
+<script>{
+const L=[["bcp","BCP"],["prima-afp","Prima AFP"],["ccl","Cámara de Comercio de Lima"],["embarcadero-41","Embarcadero 41"],["grupo-galdiaz","Grupo Galdiaz"],["razeto","Razeto Trattoria"],["pia-copello","Pía Copello"],["germania","Germania Automotriz"],["yopo","Yopo"],["bohoo","Bohoo Jewelry"],["apm-terminals","APM Terminals"],["zanesco","Zanesco"],["redson","Redson"],["jazam","Jazam"],["sudesco","Südesco"],["eic","EIC Perú"],["freesale","Freesale"],["todo-construccion","Todo Construcción"],["natalia-garces","Natalia Garcés Arquitectura"],["integral-hair","Integral Hair"],["la-nueva-casona","La Nueva Casona"],["alazena","Alazena"],["amaris","Amarís"],["baja-de-peso-ya","Baja de peso ya con Sindi"],["ig-anka-safi","Anka SAFI"],["ig-nfe","NFE"],["ig-proposito","Propósito"],["ig-la-principal","La Principal"],["ig-dental-protect","Dental Protect"],["ig-besso","Bessó Salón"],["ig-la-mancha","La Mancha"],["ig-nua","Nuà"],["ig-el-gran-tauro","Billar El Gran Tauro"],["ig-casa-del-chicharron","La Casa del Chicharrón"],["ig-euro-karts","Euro Karts Perú"],["ig-mundo-pelotas","Mundo Pelotas"],["ig-sonqo-deluxe","Sonqo Deluxe"],["ig-muted-colors","Muted Colors"],["cliente","Logo de cliente"]];
+const g=document.getElementById('logos');
+g.innerHTML=L.map(([f,a])=>`<img src="assets/${f}.png" alt="${a.replace(/"/g,'&quot;')}" loading="lazy">`).join('')+'<div class="more"><b>+400</b><span>marcas trabajadas</span></div>';
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const fmt=v=>Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,',');
+function count(el){const to=+el.dataset.to,pre=el.dataset.pre||'',suf=el.dataset.suf||'';if(calm){el.textContent=pre+fmt(to)+suf;return;}const d=to>100000?2200:1500,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,4);el.textContent=pre+fmt(to*e)+suf;if(p<1)requestAnimationFrame(f);})(t0);}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-to]').forEach(count);if(e.target.dataset.to)count(e.target);io.unobserve(e.target);}),{threshold:.18});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const v=document.getElementById('reelv'),b=document.getElementById('snd');
+const noVid=()=>{if(v.dataset.off)return;v.dataset.off=1;const im=document.createElement('img');im.src=v.poster;im.alt='Contenido de las marcas que gestionamos';im.style.cssText='width:100%;height:100%;object-fit:cover;display:block';v.replaceWith(im);const a=document.createElement('a');a.className=b.className;a.href='https://www.instagram.com/pablosaul.am/';a.target='_blank';a.rel='noopener';a.textContent='Ver más en Instagram';a.style.cssText='display:inline-flex;margin-top:28px;text-decoration:none';b.replaceWith(a);};
+v.addEventListener('error',noVid);v.querySelector&&v.addEventListener('stalled',()=>{});
+fetch(v.currentSrc||v.src,{method:'HEAD'}).then(r=>{if(!r.ok)noVid();}).catch(()=>{});
+const vio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const p=v.play();p&&p.catch&&p.catch(()=>{});}else{v.pause();}}),{threshold:.4});vio.observe(v);
+b.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;const p=v.play();p&&p.catch&&p.catch(()=>{});}b.textContent=v.muted?'Activar sonido':'Silenciar';});
+const cp=document.getElementById('copy');cp.addEventListener('click',()=>{try{navigator.clipboard.writeText('hola@pablosaul.com').then(()=>{cp.textContent='Correo copiado';setTimeout(()=>cp.textContent='Copiar correo',1800);},()=>{cp.textContent='hola@pablosaul.com';});}catch(e){cp.textContent='hola@pablosaul.com';}});
+}</script>
+</body></html>
