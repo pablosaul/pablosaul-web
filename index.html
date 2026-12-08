@@ -59,13 +59,14 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 #inicio h1{font-size:clamp(48px,8.2vw,112px);line-height:.98}
 #inicio .ghost{position:absolute;right:-6vw;top:-4vw;font:clamp(220px,34vw,560px)/1 var(--num);color:transparent;-webkit-text-stroke:2px rgba(224,40,46,.28);pointer-events:none;animation:drift 10s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translate(-40px,20px)}}
-.pill{display:inline-block;font:700 14px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px 16px;margin-bottom:32px}
+.pill{display:inline-block;white-space:nowrap;max-width:100%;font:700 14px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px 16px;margin-bottom:32px}
 .facts{display:flex;flex-wrap:wrap;gap:32px;margin-top:32px;font-weight:700;color:#474B57}
 .facts span{display:flex;align-items:baseline;gap:8px}
 .facts .n{font-size:40px;color:#B81D23}
 .hero-ph{position:relative;align-self:center}
 .hero-ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r-l);box-shadow:0 30px 60px rgba(14,18,32,.25)}
 .hero-ph::after{content:"Estratega de contenido · Lima";position:absolute;left:16px;bottom:16px;font:700 12px var(--mono);letter-spacing:.12em;text-transform:lowercase;background:var(--noche);color:var(--hueso);padding:8px 12px}
+@media(max-width:480px){.pill{letter-spacing:.04em;font-size:12px;padding:8px 12px}}
 @media(max-width:860px){#inicio .wrap{grid-template-columns:1fr;gap:40px}.hero-ph{max-width:520px;width:100%;margin:0 auto}}
 </style>
 <section class="band h" id="inicio"><div class="grid"></div><div class="wrap">
@@ -88,6 +89,7 @@ em{font-style:normal;font-family:var(--serif);font-weight:400;letter-spacing:-.0
 .mini .n{font-size:clamp(28px,2.8vw,40px);white-space:nowrap}
 .mini p:not(.n){font-size:16px;font-weight:700;color:#B8B3A8;margin-top:8px}
 @media(max-width:860px){.quien{grid-template-columns:1fr;gap:32px}}
+@media(max-width:600px){.mini{grid-template-columns:1fr;gap:8px}.mini div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 24px}.mini p:not(.n){margin-top:0;text-align:right}.mini .n{font-size:36px}}
 </style>
 <section class="band" id="quien"><div class="wrap quien">
 <div class="rv"><p class="k">Quién está detrás</p><h2>Pablo Saul Alvarado</h2><p class="role">Content marketing strategist · fundador de la agencia Don Juan</p>
@@ -345,7 +347,7 @@ td small{display:block;color:var(--piedra);font-size:14px}
 .more{aspect-ratio:1;background:var(--noche2);color:var(--hueso);border:1px solid var(--linea);border-radius:var(--r-xs);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .more b{font:400 clamp(28px,3vw,44px) var(--num);color:var(--red)}.more span{font-size:12px;font-weight:700}
 @media(max-width:960px){.logos{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media(max-width:520px){.logos{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:520px){.logos{grid-template-columns:repeat(4,minmax(0,1fr))}.more{padding:4px}.more b{font-size:24px}.more span{font-size:10px;line-height:1.2}}
 </style>
 <section class="band" id="clientes"><div class="wrap">
 <p class="k rv">Confían en nosotros</p>
