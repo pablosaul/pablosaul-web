@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proyectos IA · Pablo Saul</title>
+<meta name="description" content="Herramientas con IA creadas por Pablo Saul. Pruébalas gratis: diagnósticos, evaluaciones, mapas y apps para negocios.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Pablo Saul">
+<meta property="og:title" content="Proyectos IA · Pablo Saul"><meta property="og:description" content="7 herramientas con IA que puedes probar gratis.">
+<meta property="og:url" content="https://pablosaul.com/proyectos-ia/"><meta property="og:image" content="https://pablosaul.com/assets/og-pablosaul.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0E1220">
+<style>
+@font-face{font-family:'Inter Tight';font-weight:500;src:url(../assets/inter-tight-latin-500-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'Inter Tight';font-weight:700;src:url(../assets/inter-tight-latin-700-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'Inter Tight';font-weight:900;src:url(../assets/inter-tight-latin-900-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Anton;src:url(../assets/anton-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'Instrument Serif';src:url(../assets/instrument-serif-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:'JetBrains Mono';font-weight:700;src:url(../assets/jetbrains-mono-latin-700-normal.woff2) format("woff2");font-display:swap}
+:root{--noche:#0E1220;--noche2:#1A2033;--hueso:#EDE6D8;--piedra:#9A968C;--linea:#3A4157;--red:#E0282E;--disp:'Inter Tight',Arial,sans-serif;--num:Anton,Impact,sans-serif;--serif:'Instrument Serif',Georgia,serif;--mono:'JetBrains Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--noche);color:var(--hueso);font-family:var(--disp);font-weight:500;-webkit-font-smoothing:antialiased}
+.grid{position:fixed;inset:0;background-image:linear-gradient(var(--linea) 1px,transparent 1px),linear-gradient(90deg,var(--linea) 1px,transparent 1px);background-size:80px 80px;opacity:.22;pointer-events:none;z-index:0}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px max(5vw,20px);background:rgba(14,18,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.logo{font:900 22px var(--disp);letter-spacing:-.055em;color:var(--hueso);text-decoration:none}
+.hl{display:flex;gap:22px;align-items:center}
+.hl a{font:700 12px var(--mono);letter-spacing:.12em;color:var(--piedra);text-decoration:none;text-transform:lowercase}
+.hl a:hover{color:var(--hueso)}
+main{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,110px) max(5vw,20px) 80px}
+.k{font:700 12px var(--mono);letter-spacing:.14em;color:var(--piedra);text-transform:lowercase;display:flex;gap:10px;align-items:center}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--red);display:inline-block;animation:bl 1.4s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+h1{font:900 clamp(44px,7.4vw,104px)/.95 var(--disp);letter-spacing:-.045em;margin-top:22px;max-width:14ch}
+h1 em{font:400 1.05em var(--serif);font-style:normal;letter-spacing:-.01em}
+.lead{font-size:clamp(17px,1.7vw,21px);line-height:1.55;color:#D9D3C6;margin-top:22px;max-width:56ch}
+.count{display:flex;gap:40px;margin-top:34px;flex-wrap:wrap}
+.count b{display:block;font:400 clamp(40px,5vw,64px)/1 var(--num);color:#FF5A5F}
+.count span{font-size:15px;font-weight:700;color:#D9D3C6}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:clamp(48px,6vw,80px)}
+.card{display:flex;flex-direction:column;background:var(--noche2);border:1px solid var(--linea);border-radius:18px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .35s cubic-bezier(.2,.7,.1,1),border-color .2s}
+.card:hover{transform:translateY(-6px);border-color:var(--piedra)}
+.card:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.shot{position:relative;background:#05070D;padding:30px 10px 10px;border-bottom:1px solid var(--linea)}
+.shot::before{content:"";position:absolute;left:14px;top:12px;width:8px;height:8px;border-radius:50%;background:#FF5A5F;box-shadow:14px 0 0 #9A968C,28px 0 0 #3A4157}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:8px}
+.num{position:absolute;right:14px;top:6px;font:400 22px var(--num);color:var(--piedra)}
+.body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.tag{font:700 11px var(--mono);letter-spacing:.12em;color:var(--piedra);text-transform:lowercase}
+.card h2{font:900 24px/1.1 var(--disp);letter-spacing:-.03em;margin-top:8px}
+.card p{font-size:15.5px;line-height:1.5;color:#D9D3C6;margin-top:10px;flex:1}
+.go{margin-top:20px;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;font:800 15px var(--disp);background:var(--red);color:var(--hueso);border-radius:999px;padding:12px 20px;min-height:46px}
+.card:hover .go{background:#F23A40}
+.note{font:700 11px var(--mono);letter-spacing:.08em;color:var(--piedra);margin-top:10px;text-transform:lowercase}
+.end{margin-top:clamp(64px,8vw,110px);border-top:1px solid var(--linea);padding-top:48px;display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:32px;align-items:end}
+.end h3{font:900 clamp(30px,4vw,52px)/1.02 var(--disp);letter-spacing:-.04em}
+.end h3 em{font:400 1.05em var(--serif);font-style:normal}
+.cta{font:800 18px var(--disp);color:var(--noche);background:var(--hueso);border-radius:999px;padding:16px 30px;min-height:56px;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+footer{position:relative;z-index:1;padding:28px max(5vw,20px);border-top:1px solid var(--linea);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font:700 12px var(--mono);letter-spacing:.1em;color:var(--piedra);text-transform:lowercase}
+footer a{color:var(--piedra)}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cards{grid-template-columns:1fr}.end{grid-template-columns:1fr}.hl a.hide{display:none}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.dot{animation:none}}
+</style>
+</head>
+<body>
+<div class="grid" aria-hidden="true"></div>
+<header><a class="logo" href="/">pablo saul</a><nav class="hl" aria-label="Navegación"><a href="/" class="hide">inicio</a><a href="/diagnostico/">diagnóstico</a><a href="https://www.instagram.com/pablosaul.am/" target="_blank" rel="noopener" class="hide">@pablosaul.am</a></nav></header>
+<main>
+<p class="k"><span class="dot"></span>proyectos ia · pruébalos gratis</p>
+<h1>Herramientas con IA que puedes <em>probar</em></h1>
+<p class="lead">Así llevo la estrategia más allá del post: diagnósticos, evaluaciones, mapas y apps que resuelven un problema real de una marca o de una persona. Toca cualquiera y pruébala.</p>
+<div class="count"><div><b>7</b><span>proyectos publicados</span></div><div><b>100%</b><span>gratis y sin instalar nada</span></div></div>
+
+<div class="cards">
+
+<a class="card" href="https://pablosaul.github.io/Carreras-del-futuro/" target="_blank" rel="noopener">
+<div class="shot"><span class="num">01</span><img src="../assets/proyectos/carreras.jpg" alt="Pantalla de inicio de Carreras del futuro" loading="lazy"></div>
+<div class="body"><span class="tag">carreras · empleo</span><h2>Carreras del futuro</h2>
+<p>¿Qué tan reemplazable eres por la IA? Elige tu profesión, marca tus habilidades y recibe un índice del 0 al 100.</p>
+<span class="go">Probar →</span></div></a>
+
+<a class="card" href="https://pablosaul.github.io/pekekit/" target="_blank" rel="noopener">
+<div class="shot"><span class="num">02</span><img src="../assets/proyectos/pekekit.jpg" alt="Pantalla de Pekekit, Los snacks de mi peque" loading="lazy"></div>
+<div class="body"><span class="tag">familias · alimentación</span><h2>Pekekit</h2>
+<p>Los snacks de mi peque: dile qué tienes en casa y te da 3 ideas sanas y ricas para la lonchera, según la edad.</p>
+<span class="go">Probar →</span></div></a>
+
+<a class="card" href="https://pablosaul.github.io/evaluaci-ninfantil/testinfantil.html" target="_blank" rel="noopener">
+<div class="shot"><span class="num">03</span><img src="../assets/proyectos/infantil.jpg" alt="Pantalla de la evaluación Mi opinión cuenta" loading="lazy"></div>
+<div class="body"><span class="tag">educación · bienestar</span><h2>Evaluación infantil</h2>
+<p>«Mi opinión cuenta»: los niños de primaria cuentan cómo se sienten en el colegio para detectar a tiempo señales de bullying.</p>
+<span class="go">Probar →</span></div></a>
+
+<a class="card" href="https://pablosaul.github.io/analisis-facial/" target="_blank" rel="noopener">
+<div class="shot"><span class="num">04</span><img src="../assets/proyectos/facial.jpg" alt="Pantalla del análisis facial con IA" loading="lazy"></div>
+<div class="body"><span class="tag">salud · estética</span><h2>Análisis facial</h2>
+<p>Una selfie, 478 puntos del rostro y un informe por zonas con sugerencias. Demo creada para clínicas estéticas.</p>
+<span class="go">Probar →</span><span class="note">usa la cámara de tu celular o computadora</span></div></a>
+
+<a class="card" href="https://pablosaul.github.io/Marcador-Gran-Tauro-/" target="_blank" rel="noopener">
+<div class="shot"><span class="num">05</span><img src="../assets/proyectos/tauro.jpg" alt="Pantalla del marcador de El Gran Tauro" loading="lazy"></div>
+<div class="body"><span class="tag">entretenimiento · experiencia</span><h2>Marcador Tauro</h2>
+<p>Marcador de partidas de billar, bola 8, bola 9, billas y carambola desde el celular, con un QR en cada mesa.</p>
+<span class="go">Probar →</span></div></a>
+
+<a class="card" href="https://pablosaul.github.io/ubicatupaleta/" target="_blank" rel="noopener">
+<div class="shot"><span class="num">06</span><img src="../assets/proyectos/paleta.jpg" alt="Mapa de puntos de venta de Paletas Villaizán" loading="lazy"></div>
+<div class="body"><span class="tag">retail · ventas</span><h2>Ubica tu paleta</h2>
+<p>Mapa de los puntos de venta de Paletas Villaizán en Lima: eliges tu distrito y ves dónde comprar.</p>
+<span class="go">Probar →</span></div></a>
+
+<a class="card" href="https://pablosaul.github.io/Test/evaluacion-ortografia.html" target="_blank" rel="noopener">
+<div class="shot"><span class="num">07</span><img src="../assets/proyectos/ortografia.jpg" alt="Pantalla de la prueba de ortografía" loading="lazy"></div>
+<div class="body"><span class="tag">equipos · selección</span><h2>Test de ortografía</h2>
+<p>30 preguntas cronometradas en orden aleatorio: tildes, b/v, c/s/z, h muda y mayúsculas. Ideal para evaluar equipos.</p>
+<span class="go">Probar →</span></div></a>
+
+</div>
+
+<div class="end">
+<h3>¿Tu marca necesita una herramienta <em>así?</em></h3>
+<a class="cta" href="/diagnostico/">Pide tu diagnóstico →</a>
+</div>
+</main>
+<footer><span>© 2026 pablo saul · estratega de contenido</span><a href="/">volver a pablosaul.com</a></footer>
+</body>
+</html>
