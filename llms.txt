@@ -29,6 +29,13 @@ Cursos y diplomados, charlas y talleres de 2 a 4 horas, y conferencias sobre mar
 
 - [Inicio](https://pablosaul.com/): enfoque, método, servicios, resultados, cursos y preguntas frecuentes
 - [Proyectos IA](https://pablosaul.com/proyectos-ia/): 7 herramientas con IA gratuitas para probar
+- [Carreras del futuro](https://pablosaul.com/proyectos-ia/carreras-del-futuro/): Carreras del futuro es un diagnóstico web gratuito que calcula qué tan reemplazable es tu trabajo por la inteligencia artificial.
+- [Pekekit · Los snacks de mi peque](https://pablosaul.com/proyectos-ia/pekekit/): Pekekit «Los snacks de mi peque» es una herramienta web gratuita que te da 3 ideas de snacks sanos para la lonchera según la edad de tu hijo y lo que tienes en casa, con ingredientes que se consiguen en Perú..
+- [Evaluación infantil «Mi opinión cuenta»](https://pablosaul.com/proyectos-ia/evaluacion-infantil/): «Mi opinión cuenta» es una evaluación web gratuita para que los niños de primaria cuenten cómo se sienten en el colegio, de modo que docentes y familias puedan detectar a tiempo señales de bullying..
+- [Análisis facial con IA](https://pablosaul.com/proyectos-ia/analisis-facial/): El análisis facial con IA es una demo web gratuita: te tomas una selfie, la herramienta lee 478 puntos de tu rostro y te entrega un informe por zonas con sugerencias.
+- [Marcador Tauro](https://pablosaul.com/proyectos-ia/marcador-tauro/): Marcador Tauro es una app web gratuita para llevar el marcador de partidas de billar, bola 8, bola 9, billas y carambola desde el celular.
+- [Ubica tu paleta](https://pablosaul.com/proyectos-ia/ubica-tu-paleta/): Ubica tu paleta es un mapa web gratuito de los puntos de venta de Paletas Villaizán: eliges tu distrito y ves en el mapa las bodegas donde venden sus paletas, con su dirección.
+- [Test de ortografía](https://pablosaul.com/proyectos-ia/test-de-ortografia/): El test de ortografía es una prueba web gratuita de 30 preguntas cronometradas, en orden aleatorio, sobre tildes, b y v, c, s y z, h muda y mayúsculas.
 - [Diagnóstico de tu marca](https://pablosaul.com/diagnostico/): 8 preguntas para recibir el diagnóstico por WhatsApp
 
 ## Contacto y redes
