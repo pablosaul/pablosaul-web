@@ -97,6 +97,7 @@ footer a{color:var(--piedra)}
 .hero .foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 42%;border-radius:18px;display:block}
 .preg{border-top:1px solid var(--linea);padding-top:32px;scroll-margin-top:90px}.preg h2{font-size:clamp(26px,3vw,36px)}
 .resp{font-size:20px!important;color:var(--hueso)!important;font-weight:700}
+footer .fl{display:flex;flex-wrap:wrap;gap:8px 20px}
 .sec .qa summary h3{margin:0;font:inherit;letter-spacing:inherit}.comp b{flex:none}.hero .foto img{height:auto}
 @media(max-width:860px){.pasos,.pasos.tres{grid-template-columns:1fr}.hero .foto{max-width:460px}}
 @media(max-width:480px){.hl{gap:14px}.hl a{letter-spacing:.04em}}
