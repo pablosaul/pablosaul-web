@@ -1,6 +1,6 @@
 # Pablo Saul · Estratega de contenido
 
-> Pablo Saul Alvarado es estratega de contenido (content marketing strategist) en Lima, Perú, y fundador de la agencia Don Juan. Tiene 14 años de experiencia y más de 400 marcas trabajadas. Desde 2023 es docente del Centro de Capacitación de la Cámara de Comercio de Lima. Su enfoque: contenido que muestra el problema y la consecuencia que vive el cliente, para llegar también a quien aún no sabe que necesita el producto, y no solo al que ya va a comprar.
+> Pablo Saul Alvarado es estratega de contenido e inteligencia artificial (content marketing strategist) en Lima, Perú, y fundador de la agencia Don Juan. Tiene 14 años de experiencia y más de 400 marcas trabajadas. Desde 2023 es docente del Centro de Capacitación de la Cámara de Comercio de Lima. Su enfoque: contenido que muestra el problema y la consecuencia que vive el cliente, para llegar también a quien aún no sabe que necesita el producto, y no solo al que ya va a comprar.
 
 ## Servicios
 
@@ -28,10 +28,18 @@ Cursos y diplomados, charlas y talleres de 2 a 4 horas, y conferencias sobre mar
 ## Páginas
 
 - [Inicio](https://pablosaul.com/): enfoque, método, servicios, resultados, cursos y preguntas frecuentes
+- [Estrategia de contenido](https://pablosaul.com/estrategia-de-contenido/): qué incluye, para quién es y cómo se trabaja
+- [Gestión de redes sociales](https://pablosaul.com/gestion-de-redes-sociales/): ideas, producción, publicación y reporte mensual
+- [Inteligencia artificial para empresas](https://pablosaul.com/inteligencia-artificial-para-empresas/): herramientas con IA para marcas y qué problema resuelve cada una
+- [Cursos y conferencias](https://pablosaul.com/cursos-y-conferencias/): formatos, temas y contacto
+- [Casos de éxito](https://pablosaul.com/casos-de-exito/): resultados con datos de Metricool
+- [Caso cafetería en TikTok](https://pablosaul.com/casos-de-exito/cafeteria-en-tiktok/): 25,264 seguidores; mediana de 11,009 vistas en historias del equipo frente a 1,220 en videos de producto
+- [Caso viajes de estudio en TikTok](https://pablosaul.com/casos-de-exito/viajes-de-estudio-en-tiktok/): de 50 a 2,362 seguidores respondiendo dudas de los padres
+- [Preguntas de empresarios](https://pablosaul.com/preguntas/): costos, TikTok, elección de agencia, IA para vender y medición
 - [Proyectos IA](https://pablosaul.com/proyectos-ia/): 7 herramientas con IA gratuitas para probar
 - [Carreras del futuro](https://pablosaul.com/proyectos-ia/carreras-del-futuro/): Carreras del futuro es un diagnóstico web gratuito que calcula qué tan reemplazable es tu trabajo por la inteligencia artificial.
-- [Pekekit · Los snacks de mi peque](https://pablosaul.com/proyectos-ia/pekekit/): Pekekit «Los snacks de mi peque» es una herramienta web gratuita que te da 3 ideas de snacks sanos para la lonchera según la edad de tu hijo y lo que tienes en casa, con ingredientes que se consiguen en Perú..
-- [Evaluación infantil «Mi opinión cuenta»](https://pablosaul.com/proyectos-ia/evaluacion-infantil/): «Mi opinión cuenta» es una evaluación web gratuita para que los niños de primaria cuenten cómo se sienten en el colegio, de modo que docentes y familias puedan detectar a tiempo señales de bullying..
+- [Pekekit · Los snacks de mi peque](https://pablosaul.com/proyectos-ia/pekekit/): Pekekit «Los snacks de mi peque» es una herramienta web gratuita que te da 3 ideas de snacks sanos para la lonchera según la edad de tu hijo y lo que tienes en casa, con ingredientes que se consiguen en Perú.
+- [Evaluación infantil «Mi opinión cuenta»](https://pablosaul.com/proyectos-ia/evaluacion-infantil/): «Mi opinión cuenta» es una evaluación web gratuita para que los niños de primaria cuenten cómo se sienten en el colegio, de modo que docentes y familias puedan detectar a tiempo señales de bullying.
 - [Análisis facial con IA](https://pablosaul.com/proyectos-ia/analisis-facial/): El análisis facial con IA es una demo web gratuita: te tomas una selfie, la herramienta lee 478 puntos de tu rostro y te entrega un informe por zonas con sugerencias.
 - [Marcador Tauro](https://pablosaul.com/proyectos-ia/marcador-tauro/): Marcador Tauro es una app web gratuita para llevar el marcador de partidas de billar, bola 8, bola 9, billas y carambola desde el celular.
 - [Ubica tu paleta](https://pablosaul.com/proyectos-ia/ubica-tu-paleta/): Ubica tu paleta es un mapa web gratuito de los puntos de venta de Paletas Villaizán: eliges tu distrito y ves en el mapa las bodegas donde venden sus paletas, con su dirección.

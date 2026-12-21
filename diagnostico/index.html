@@ -62,6 +62,7 @@ textarea{min-height:120px}
 @media(max-width:600px){main{align-items:flex-start;padding-top:120px}.count{font-size:24px}}
 </style>
 <link rel="canonical" href="https://pablosaul.com/diagnostico/">
+<script src="/assets/medicion.js" defer></script>
 </head>
 <body>
 <div class="grid" aria-hidden="true"></div>
@@ -73,7 +74,7 @@ textarea{min-height:120px}
 
 <section class="step on" data-i="0">
 <p class="k"><span class="dot"></span>diagnóstico de tu marca</p>
-<h1>¿Deseas contratar mis <em>servicios?</em></h1>
+<h1>Empecemos por <em>tu marca</em></h1>
 <p class="sub">Responde 8 preguntas rápidas sobre tu negocio y tus redes. Con eso preparo el diagnóstico de tu marca y te escribo por WhatsApp.</p>
 <div class="row"><button type="button" class="go" data-next>Comenzar →</button><span class="hint">toma 2 minutos</span></div>
 </section>
@@ -137,6 +138,7 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzlY6ro9oBFvc36GFbcRvl
 const steps=[...document.querySelectorAll('.step')], f=document.getElementById('f'), bar=document.getElementById('bar'), back=document.getElementById('back'), count=document.getElementById('count');
 const data={}; let i=0;
 function show(n){
+  if(window.medir&&n>i&&n<9) window.medir(n===1?'diagnostico_inicio':'diagnostico_paso',{pregunta:n});
   steps[i].classList.remove('on'); i=n; steps[i].classList.add('on');
   bar.style.width=(Math.min(i,8)/8*100)+'%';
   back.hidden=!(i>0&&i<9); count.hidden=!(i>0&&i<9);
@@ -177,7 +179,7 @@ f.addEventListener('submit',async ev=>{
   try{
     await fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)});
     const n=(data.nombre||'').split(' ')[0]; if(n) document.getElementById('nm').textContent=n+'.';
-    show(9); bar.style.width='100%';
+    show(9); bar.style.width='100%'; if(window.medir) window.medir('diagnostico_enviado');
   }catch(err){ e.textContent='No se pudo enviar. Revisa tu conexión e inténtalo otra vez.'; btn.disabled=false; btn.textContent='Enviar →'; }
 });
 })();
